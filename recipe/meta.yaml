@@ -1,5 +1,5 @@
 {% set name = "nd2" %}
-{% set version = "0.12.0" %}
+{% set version = "0.12.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: f161acb508a44c40b58968838c5772cbff9f067375640aadee8bc468c1315c72
+  sha256: 93b638e22eff7a97948408a6eb8887329f315548701ebac9b531688bf4c58a2f
 
 build:
   noarch: python
